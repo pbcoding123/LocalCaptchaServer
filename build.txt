@@ -1,0 +1,1 @@
+pyinstaller server.py --add-data "D:\pythonProject\.venv\Lib\site-packages\ddddocr\common.onnx;ddddocr" --add-data "D:\pythonProject\.venv\Lib\site-packages\ddddocr\common_old.onnx;ddddocr" --add-data "D:\pythonProject\.venv\Lib\site-packages\ddddocr\common_det.onnx;ddddocr"
